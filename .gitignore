@@ -1,0 +1,21 @@
+# Dataset & cache
+yolo_dataset/
+archive/
+*.zip
+*.tar.gz
+
+# Model weights (upload lên GitHub Releases thay vì commit)
+*.pt
+*.pth
+yolov8_runs/*/weights/
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+
+# Word & OS temp files
+~$*.docx
+Thumbs.db
+.DS_Store
